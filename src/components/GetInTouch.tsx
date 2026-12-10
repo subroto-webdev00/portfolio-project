@@ -145,8 +145,9 @@ export default function GetInTouch() {
                 </h3>
 
                 <p className="text-base leading-relaxed text-[#8A8A9A]">
-                  Open to freelance work, internships, junior developer roles,
-                  and collaborative open-source projects.
+                  If you need to solve any problem, hire me. I am also open to
+                  freelance work, internships, junior developer roles, and
+                  collaborative open-source projects.
                 </p>
               </div>
 
