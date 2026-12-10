@@ -140,8 +140,8 @@ export default function GetInTouch() {
 
                 {/* CTA Heading */}
                 <h3 className="text-3xl font-extrabold leading-[1.2] tracking-tight text-white sm:text-4xl">
-                  Let&apos;s Build Something{" "}
-                  <span className="text-[#6869E8]">Scalable</span> Together
+                  Do You Need a{" "}
+                  <span className="text-[#6869E8]">Solution</span>?
                 </h3>
 
                 <p className="text-base leading-relaxed text-[#8A8A9A]">
