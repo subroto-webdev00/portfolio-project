@@ -48,7 +48,7 @@ export default function Hero() {
 
           {/* Technology Stack */}
           <div className="pt-0 reveal-load reveal-d3">
-            <div className="flex flex-nowrap items-center gap-2 overflow-hidden">
+            <div className="flex flex-wrap items-center gap-2">
               {[
                 "Python",
                 "TypeScript",
