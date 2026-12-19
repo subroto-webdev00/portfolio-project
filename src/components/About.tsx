@@ -50,9 +50,9 @@ export default function About() {
               Who Am I?
             </h3>
             <p className="text-base text-[#8A8A9A] leading-relaxed">
-              I am a Forward Deployed Engineer passionate about solving complex
-              real-world problems through scalable software and AI-powered
-              solutions. I specialize in backend engineering, API development,
+              I am Subroto Roy, also known as TPI Subroto, a Forward Deployed
+              Engineer passionate about solving complex real-world problems
+              through scalable software and AI-powered solutions. I specialize in backend engineering, API development,
               database architecture, and cloud infrastructure.
             </p>
             <p className="text-base text-[#8A8A9A] leading-relaxed">
@@ -65,7 +65,7 @@ export default function About() {
             <div className="flex items-center gap-3 pt-2">
               <span className="text-[#6869E8] text-lg">🎓</span>
               <span className="text-[14px] text-[#8A8A9A]">
-                Diploma in Computer Technology in Bangladesh
+                Diploma in Computer Technology — Thakurgaon Polytechnic Institute (TPI), Bangladesh
               </span>
             </div>
             <a

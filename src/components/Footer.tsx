@@ -65,8 +65,10 @@ export default function Footer() {
             </Link>
 
             <p className="text-base text-[#8A8A9A] leading-relaxed max-w-sm">
-              AI-Powered Forward Deployed Engineer building modern web applications
-              and scalable systems that turn ideas into real-world impact.
+              Subroto Roy (TPI Subroto) — AI-Powered Forward Deployed Engineer from
+              Thakurgaon Polytechnic Institute (TPI), building modern web
+              applications and scalable systems that turn ideas into real-world
+              impact.
             </p>
 
             <div className="flex items-center gap-3 pt-1">
