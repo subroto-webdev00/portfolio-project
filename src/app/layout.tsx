@@ -35,8 +35,6 @@ export const metadata: Metadata = {
     "Thakurgaon Polytechnic Subroto",
     "TPI Thakurgaon",
     "Thakurgaon Polytechnic Institute",
-    "Mechatronics Technology",
-    "Mechatronics Technology TPI",
     "developer subroto",
     "Jibon",
     "Jibon Kumar",
