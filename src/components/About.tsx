@@ -65,7 +65,7 @@ export default function About() {
             <div className="flex items-center gap-3 pt-2">
               <span className="text-[#6869E8] text-lg">🎓</span>
               <span className="text-[14px] text-[#8A8A9A]">
-                Diploma in Computer Technology — Thakurgaon Polytechnic Institute (TPI), Bangladesh
+                Diploma in Mechatronics Technology — Thakurgaon Polytechnic Institute (TPI), Bangladesh
               </span>
             </div>
             <a
